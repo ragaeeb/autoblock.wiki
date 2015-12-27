@@ -1,12 +1,12 @@
 # v4.2.0.0:
-Can't check the move to spam #231
-Cannot block keywords from Conversations tab #232
-On first launch tutorials from the Logs pane show up even though the user is in the Conversations tab #233
-Don't unnecessarily load the Logs tab if the user chooses to start at the Conversations tab #234
-Keywords are not refreshed when blocked from the Conversations tab #235
-Don't persist selected account in main settings file #236
-Once the user purchases a good they cannot seem to turn it off #237
-Refresh purchases when Error Recovery is triggered #238
+* Can't check the move to spam #231
+* Cannot block keywords from Conversations tab #232
+* On first launch tutorials from the Logs pane show up even though the user is in the Conversations tab #233
+* Don't unnecessarily load the Logs tab if the user chooses to start at the Conversations tab #234
+* Keywords are not refreshed when blocked from the Conversations tab #235
+* Don't persist selected account in main settings file #236
+* Once the user purchases a good they cannot seem to turn it off #237
+* Refresh purchases when Error Recovery is triggered #238
 
 # v4.0.0.0:
 * General code cleanup and refactoring #65
