@@ -1,3 +1,7 @@
+# v4.3.0.0:
+* If messages come in before the app is initialized they are automatically deleted #239
+* Share action no longer seems to be working #240
+
 # v4.2.0.0:
 * Can't check the move to spam #231
 * Cannot block keywords from Conversations tab #232
